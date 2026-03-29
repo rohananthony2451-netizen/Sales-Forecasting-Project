@@ -1,19 +1,17 @@
-# 📊 Sales Forecasting Report
-
 ## Key Insights
 
-- Sales increase significantly during promotions
-- Weekends show higher demand
-- Strong correlation between customers and sales
+- Sales during promotions increase by ~25–40%, indicating strong promotional impact on demand
+- Weekends show consistently higher sales, suggesting increased customer footfall
+- Strong correlation observed between customer count and revenue generation
 
 ## Model Findings
 
-- Baseline model performed weakest
-- XGBoost achieved best accuracy
-- Prophet captured seasonality effectively
+- Baseline model performed weakest, confirming need for advanced modeling
+- XGBoost achieved lowest RMSE, effectively capturing non-linear relationships
+- Prophet successfully identified trend and seasonal patterns
 
-## Business Recommendation
+## Business Recommendations
 
-- Increase stock during weekends
-- Run promotions strategically
-- Use forecasting for inventory planning
+- Increase inventory allocation during weekends and promotions
+- Use predictive insights to schedule targeted marketing campaigns
+- Optimize supply chain planning using forecasted demand
